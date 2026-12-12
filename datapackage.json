@@ -1,7 +1,7 @@
 {
   "name": "continent-codes",
-  "title": "List of continent codes",
-  "description": "Two-letter codes and English names for the seven continents (Africa, Antarctica, Asia, Europe, North America, Oceania, South America). Data was compiled manually from multiple reference sources.",
+  "title": "Continent Codes",
+  "description": "Two-letter codes for the seven continents, from AF for Africa to SA for South America. North America's code, NA, is read as a missing value by many tools, so turn that default off when loading. Compiled from GeoNames and other references.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
